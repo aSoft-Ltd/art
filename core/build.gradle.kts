@@ -27,7 +27,7 @@ kotlin {
         }
     }
 
-//    androidTarget {
+//    android {
         // compilations.all {
         //    compileTaskProvider {
         //        compilerOptions.jvmTarget = JvmTarget.JVM_17
