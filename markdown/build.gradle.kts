@@ -1,6 +1,4 @@
-@file:OptIn(ExperimentalComposeLibrary::class)
 
-import org.jetbrains.compose.ExperimentalComposeLibrary
 import org.jetbrains.kotlin.gradle.plugin.KotlinSourceSetTree
 
 plugins {
@@ -33,7 +31,7 @@ kotlin {
             useJUnitPlatform()
         }
     }
-    js(IR) {
+    js {
         browser()
         nodejs()
     }
